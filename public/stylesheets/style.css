@@ -1,8 +1,57 @@
 body {
   padding: 50px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  background-color: #1F1F1F;
 }
 
 a {
   color: #00B7FF;
+}
+
+h1 {
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 5vh;
+}
+
+h1:hover {
+  transition: transform 0.3s ease;
+  transform: scale(1.05);
+}
+.container {
+  
+  background-color: #FFFFFF;
+  border: 1px solid #9d0d0d;
+  text-align: center;
+  font-size: 2.5vh;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+
+ 
+}
+
+.row:hover {
+  transition: transform 0.3s ease;
+  transform: scale(1.05);
+
+}
+
+button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  font-size: 2.5vh;
+  background-color: #00B7FF;
+  border: none;
+  border-radius: 5px;
+  
+}
+
+button:hover {
+  background-color: #1aa2dc;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  transition: transform 0.3s ease;
+  transform: scale(1.05);
 }
